@@ -1,0 +1,33 @@
+.lms{background:#F3E8E4;border-radius:16px;max-width:1120px;margin:0 auto;padding:32px 20px 64px;color:#40141F;font-family:Manrope,system-ui,sans-serif}
+.lms h1,.lms h2,.lms h3{font-family:Fraunces,Georgia,serif;margin:0 0 8px;line-height:1.2}
+.lms h1{font-size:2.2rem}.lms h2{font-size:1.5rem}.lms h3{font-size:1.1rem}
+.lms p{margin:0 0 12px;max-width:68ch;line-height:1.65}
+.lms .panel{background:#fff;border:1px solid #EBDCD9;border-radius:12px;padding:20px}
+.lms button{font:inherit;cursor:pointer;border:1px solid #983E4F;border-radius:8px;padding:8px 14px;background:#fff;color:#8B2E3E}
+.lms button.primary{background:#8B2E3E;color:#fff}
+.lms button:focus-visible,.lms input:focus-visible,.lms textarea:focus-visible{outline:3px solid #C69E99;outline-offset:2px}
+.lms input,.lms textarea{font:inherit;width:100%;border:1px solid #C69E99;border-radius:8px;padding:10px;background:#fff;color:inherit}
+.lms ul{list-style:none;margin:0;padding:0}
+.lms .rows li{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #EBDCD9}
+.lms progress{width:160px;accent-color:#983E4F}
+.lms .split{display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start}
+.lms .outline button{display:block;width:100%;text-align:left;border:0;padding:7px 8px}
+.lms .outline button[aria-current=true]{background:#F0E3E0;font-weight:700}
+.lms .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px}
+.lms .tabs button[aria-pressed=true]{background:#8B2E3E;color:#fff}
+@media(max-width:760px){.lms .split{grid-template-columns:1fr}}
+.lms label{display:block;margin-bottom:6px}
+.lms.team{background:linear-gradient(180deg,#F0E3E0,#F3E8E4 360px);padding-top:48px}
+.team h1{font-size:clamp(2rem,5vw,3.2rem);color:#40141F}
+.team p{color:#7C2938}
+.team .tabs{margin:24px 0 32px}
+.team .tabs button{border-radius:99px;padding:10px 18px;border-color:#C69E99}
+.team .tabs button[aria-pressed=true]{background:#511A26;border-color:#511A26}
+.team .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px}
+.team .cards li{background:#fff;border:1px solid #EBDCD9;border-radius:24px;padding:32px;display:flex;flex-direction:column;align-items:flex-start;gap:16px;box-shadow:0 14px 32px -20px rgba(30,66,142,.45)}
+.team .avatar{width:80px;height:80px;border-radius:50%;display:grid;place-items:center;font:600 1.6rem Fraunces,Georgia,serif;color:#fff;background:linear-gradient(135deg,#511A26,#9F4657);outline:6px solid #F0E3E0}
+.team .role{background:#F0E3E0;color:#8B2E3E;border-radius:99px;padding:6px 14px;font-size:.9rem;font-weight:700}
+.team h3{font-size:1.6rem;margin:0}
+.team .cards p{margin:0}
+.team button.link{margin-top:auto;border-radius:99px;padding:9px 18px}
+.team button.link:hover{background:#8B2E3E;color:#fff}
